@@ -1,0 +1,23 @@
+{
+  "name": "backend",
+  "version": "1.0.0",
+  "description": "Student portal backend using Express and MongoDB",
+  "main": "server.js",
+  "scripts": {
+  "start": "node index.js",
+  "server": "nodemon index.js"
+},
+
+  "author": "Hamdi Aman",
+  "license": "ISC",
+  "dependencies": {
+    "axios": "^1.7.9",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mongoose": "^8.8.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.10"
+  }
+}
